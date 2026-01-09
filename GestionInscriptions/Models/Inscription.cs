@@ -14,7 +14,6 @@ namespace Models
         public int ClasseId { get; set; }
         public int AnneScolaireId { get; set; }
 
-        // Navigation properties
         [ForeignKey("EtudiantId")]
         public Etudiant? Etudiant { get; set; }
 

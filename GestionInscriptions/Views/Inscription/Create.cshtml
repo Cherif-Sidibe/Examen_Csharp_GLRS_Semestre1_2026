@@ -1,0 +1,61 @@
+@model Models.Inscription
+
+@{
+    ViewData["Title"] = "Nouvelle Inscription";
+}
+
+<div class="container my-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h3 class="text mb-4">Nouvelle Inscription</h3>
+        <a asp-action="Index" class="btn btn-secondary">Retour à la liste</a>
+    </div>
+
+    <div class="card">
+        <div class="card-body">
+            <form asp-action="Create" method="post">
+                @Html.AntiForgeryToken()
+
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <label asp-for="EtudiantId" class="form-label">Étudiant</label>
+                        <select asp-for="EtudiantId" asp-items="@ViewBag.Etudiants" class="form-select">
+                            <option value="">-- Sélectionner un étudiant --</option>
+                        </select>
+                        <span asp-validation-for="EtudiantId" class="text-danger"></span>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label asp-for="ClasseId" class="form-label">Classe</label>
+                        <select asp-for="ClasseId" asp-items="@ViewBag.Classes" class="form-select">
+                            <option value="">-- Sélectionner une classe --</option>
+                        </select>
+                        <span asp-validation-for="ClasseId" class="text-danger"></span>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label asp-for="AnneScolaireId" class="form-label">Année Scolaire</label>
+                        <select asp-for="AnneScolaireId" asp-items="@ViewBag.AnneesScolaires" class="form-select">
+                            <option value="">-- Sélectionner une année --</option>
+                        </select>
+                        <span asp-validation-for="AnneScolaireId" class="text-danger"></span>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label asp-for="Montant" class="form-label">Montant (FCFA)</label>
+                        <input asp-for="Montant" type="number" class="form-control" placeholder="Ex: 150000" />
+                        <span asp-validation-for="Montant" class="text-danger"></span>
+                    </div>
+                </div>
+
+                <div class="mt-4">
+                    <button type="submit" class="btn btn-primary">Enregistrer</button>
+                    <a asp-action="Index" class="btn btn-outline-secondary ms-2">Annuler</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

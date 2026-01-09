@@ -168,3 +168,5 @@ C:\Users\cherif\OneDrive\Documents\Cour ISM\L3\S1\CoursCSharp\Exam\GestionInscri
 C:\Users\cherif\OneDrive\Documents\Cour ISM\L3\S1\CoursCSharp\Exam\GestionInscriptions\obj\Debug\net9.0\GestionInscriptions.pdb
 C:\Users\cherif\OneDrive\Documents\Cour ISM\L3\S1\CoursCSharp\Exam\GestionInscriptions\obj\Debug\net9.0\GestionInscriptions.genruntimeconfig.cache
 C:\Users\cherif\OneDrive\Documents\Cour ISM\L3\S1\CoursCSharp\Exam\GestionInscriptions\obj\Debug\net9.0\ref\GestionInscriptions.dll
+C:\Users\cherif\OneDrive\Documents\Cour ISM\L3\S1\CoursCSharp\Exam\GestionInscriptions\bin\Debug\net9.0\Npgsql.dll
+C:\Users\cherif\OneDrive\Documents\Cour ISM\L3\S1\CoursCSharp\Exam\GestionInscriptions\bin\Debug\net9.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
